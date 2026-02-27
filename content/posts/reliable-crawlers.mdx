@@ -1,0 +1,19 @@
+---
+title: "Building Reliable Crawlers"
+date: "2026-02-10"
+excerpt: "A quick checklist for resilient crawling and clean datasets."
+tags: ["Crawling", "Data", "Python"]
+---
+
+# Building Reliable Crawlers
+
+High-quality crawling comes from consistency. My checklist:
+
+- rotate user agents and respect rate limits
+- normalize data early
+- design for retry and dedupe
+
+## Common Pitfalls
+
+Avoid brittle selectors and always track failure reasons. A small amount of logging
+goes a long way when you scale.
